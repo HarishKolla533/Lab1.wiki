@@ -18,7 +18,7 @@ Screenshot of list of issues:
 
 Screenshot of List of milestones:
 
-https://github.com/HarishKolla533/Lab1/blob/master/Documentation/List%20of%20Milestones.png
+![](https://github.com/HarishKolla533/Lab1/blob/master/Documentation/List%20of%20Milestones.png)
 
 Screenshot of Milestone1:
 
@@ -34,4 +34,4 @@ Screenshot of Milestone3:
 
 Screenshot of Board:
 
-https://github.com/HarishKolla533/Lab1/blob/master/Documentation/Board.png
+![](https://github.com/HarishKolla533/Lab1/blob/master/Documentation/Board.png)
